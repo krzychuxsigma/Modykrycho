@@ -6,87 +6,317 @@
 //   2. Skopiuj cały blok { ... } jednego moda, wklej go NA GÓRZE listy i zmień dane.
 //   3. Pamiętaj o przecinku między blokami.
 //  Najnowszy mod daj na samą górę, wtedy dostanie znaczek "Nowość".
-//  W "files" wpisz osobny plik dla każdej wersji Minecrafta.
+//  W "files" wpisz osobny plik dla każdej wersji Minecrafta (najnowsza na górze).
 //  fabricApi: true znaczy, że mod potrzebuje Fabric API.
 // =====================================================================
 
 window.MODS = [
   {
-    name: "No Fog",
-    version: "1.2.1",
-    icon: "nofog",
-    fabricApi: false,
-    files: [
-      { mc: "1.21.8", file: "nofog-1.2.1-mc1.21.8.jar", size: "16 KB" }
+    "name": "No Fog",
+    "version": "1.2.1",
+    "icon": "nofog",
+    "fabricApi": false,
+    "files": [
+      {
+        "mc": "1.21.11",
+        "file": "nofog-1.2.1-mc1.21.11.jar",
+        "size": "16 KB"
+      },
+      {
+        "mc": "1.21.10",
+        "file": "nofog-1.2.1-mc1.21.10.jar",
+        "size": "16 KB"
+      },
+      {
+        "mc": "1.21.9",
+        "file": "nofog-1.2.1-mc1.21.9.jar",
+        "size": "16 KB"
+      },
+      {
+        "mc": "1.21.8",
+        "file": "nofog-1.2.1-mc1.21.8.jar",
+        "size": "16 KB"
+      },
+      {
+        "mc": "1.21.7",
+        "file": "nofog-1.2.1-mc1.21.7.jar",
+        "size": "16 KB"
+      },
+      {
+        "mc": "1.21.6",
+        "file": "nofog-1.2.1-mc1.21.6.jar",
+        "size": "16 KB"
+      },
+      {
+        "mc": "1.21.5",
+        "file": "nofog-1.2.1-mc1.21.5.jar",
+        "size": "16 KB"
+      },
+      {
+        "mc": "1.21.4",
+        "file": "nofog-1.2.1-mc1.21.4.jar",
+        "size": "16 KB"
+      },
+      {
+        "mc": "1.21.3",
+        "file": "nofog-1.2.1-mc1.21.3.jar",
+        "size": "16 KB"
+      },
+      {
+        "mc": "1.21.2",
+        "file": "nofog-1.2.1-mc1.21.2.jar",
+        "size": "16 KB"
+      },
+      {
+        "mc": "1.21.1",
+        "file": "nofog-1.2.1-mc1.21.1.jar",
+        "size": "16 KB"
+      },
+      {
+        "mc": "1.21",
+        "file": "nofog-1.2.1-mc1.21.jar",
+        "size": "16 KB"
+      }
     ],
-    summary: "Usuwa mgłę, żeby widzieć wszystko aż do końca render distance.",
-    features: [
+    "summary": "Usuwa mgłę, żeby widzieć wszystko aż do końca render distance.",
+    "features": [
       "Bez mgły w Netherze i w Endzie",
       "Czysty widok pod wodą i w lawie",
       "Blindness i darkness nie zasłaniają świata",
       "Bez mgły od deszczu i przy bossach",
       "Działa z Sodium i Iris"
     ],
-    note: "Wyłącza blindness i darkness, więc na serwerach może to być traktowane jak cheat. Najlepiej grać z nim w singlu."
+    "note": "Wyłącza blindness i darkness, więc na serwerach może to być traktowane jak cheat. Najlepiej grać z nim w singlu."
   },
   {
-    name: "Trening PvP",
-    version: "3.1",
-    icon: "trening",
-    fabricApi: true,
-    files: [
-      { mc: "1.21.8", file: "krycho48trening-1.21.8.jar", size: "119 KB" }
+    "name": "Armor HUD",
+    "version": "1.1.0",
+    "icon": "armorhud",
+    "fabricApi": true,
+    "files": [
+      {
+        "mc": "1.21.11",
+        "file": "krycho48armorhud-1.1.0-mc1.21.11.jar",
+        "size": "28 KB"
+      },
+      {
+        "mc": "1.21.10",
+        "file": "krycho48armorhud-1.1.0-mc1.21.10.jar",
+        "size": "28 KB"
+      },
+      {
+        "mc": "1.21.9",
+        "file": "krycho48armorhud-1.1.0-mc1.21.9.jar",
+        "size": "28 KB"
+      },
+      {
+        "mc": "1.21.8",
+        "file": "krycho48armorhud-1.1.0-mc1.21.8.jar",
+        "size": "28 KB"
+      },
+      {
+        "mc": "1.21.7",
+        "file": "krycho48armorhud-1.1.0-mc1.21.7.jar",
+        "size": "28 KB"
+      },
+      {
+        "mc": "1.21.6",
+        "file": "krycho48armorhud-1.1.0-mc1.21.6.jar",
+        "size": "28 KB"
+      },
+      {
+        "mc": "1.21.5",
+        "file": "krycho48armorhud-1.1.0-mc1.21.5.jar",
+        "size": "23 KB"
+      },
+      {
+        "mc": "1.21.4",
+        "file": "krycho48armorhud-1.1.0-mc1.21.4.jar",
+        "size": "23 KB"
+      },
+      {
+        "mc": "1.21.3",
+        "file": "krycho48armorhud-1.1.0-mc1.21.3.jar",
+        "size": "23 KB"
+      },
+      {
+        "mc": "1.21.2",
+        "file": "krycho48armorhud-1.1.0-mc1.21.2.jar",
+        "size": "23 KB"
+      },
+      {
+        "mc": "1.21.1",
+        "file": "krycho48armorhud-1.1.0-mc1.21.1.jar",
+        "size": "23 KB"
+      },
+      {
+        "mc": "1.21",
+        "file": "krycho48armorhud-1.1.0-mc1.21.jar",
+        "size": "23 KB"
+      }
     ],
-    summary: "Trening PvP w singlu: walki z botami, 6 trybów i lekcje ze zwolnionym czasem.",
-    features: [
+    "summary": "Zbroja obok paska ekwipunku z procentem wytrzymałości i ostrzeżeniem dźwiękowym.",
+    "features": [
+      "Procent wytrzymałości każdej części zbroi",
+      "Nowość: sam ustawiasz, od ilu procent zbroja ma pikać (1–50%)",
+      "Regulowana głośność, test dźwięku i szybkie wyciszanie klawiszem M",
+      "Liczniki PvP: bloki, totemy, złote i zaklęte jabłka, strzały, mikstury i butelki z expem",
+      "Menu ustawień pod klawiszem J"
+    ],
+    "note": ""
+  },
+  {
+    "name": "Trening PvP",
+    "version": "1.0.0",
+    "icon": "trening",
+    "fabricApi": true,
+    "files": [
+      {
+        "mc": "1.21.11",
+        "file": "krycho48trening-1.0.0-mc1.21.11.jar",
+        "size": "122 KB"
+      },
+      {
+        "mc": "1.21.10",
+        "file": "krycho48trening-1.0.0-mc1.21.10.jar",
+        "size": "122 KB"
+      },
+      {
+        "mc": "1.21.9",
+        "file": "krycho48trening-1.0.0-mc1.21.9.jar",
+        "size": "122 KB"
+      },
+      {
+        "mc": "1.21.8",
+        "file": "krycho48trening-1.0.0-mc1.21.8.jar",
+        "size": "121 KB"
+      },
+      {
+        "mc": "1.21.7",
+        "file": "krycho48trening-1.0.0-mc1.21.7.jar",
+        "size": "121 KB"
+      },
+      {
+        "mc": "1.21.6",
+        "file": "krycho48trening-1.0.0-mc1.21.6.jar",
+        "size": "121 KB"
+      },
+      {
+        "mc": "1.21.5",
+        "file": "krycho48trening-1.0.0-mc1.21.5.jar",
+        "size": "105 KB"
+      },
+      {
+        "mc": "1.21.4",
+        "file": "krycho48trening-1.0.0-mc1.21.4.jar",
+        "size": "105 KB"
+      },
+      {
+        "mc": "1.21.3",
+        "file": "krycho48trening-1.0.0-mc1.21.3.jar",
+        "size": "107 KB"
+      },
+      {
+        "mc": "1.21.2",
+        "file": "krycho48trening-1.0.0-mc1.21.2.jar",
+        "size": "107 KB"
+      },
+      {
+        "mc": "1.21.1",
+        "file": "krycho48trening-1.0.0-mc1.21.1.jar",
+        "size": "105 KB"
+      },
+      {
+        "mc": "1.21",
+        "file": "krycho48trening-1.0.0-mc1.21.jar",
+        "size": "105 KB"
+      }
+    ],
+    "summary": "Trening PvP w singlu: walki z botami, 6 trybów i lekcje ze zwolnionym czasem.",
+    "features": [
       "Tryby: Crystal PvP, Sword, Axe, UHC, Mace i Pot",
       "Boty od Manekina do Legendy, 6 poziomów trudności",
       "Lekcje: kryształy, krytyki, tempo ciosów, tarcza i siekiera, łuk, mikstury, TNT",
       "Zwolnione tempo gry i podpowiedzi przy nauce",
       "Osobny, pusty świat z areną, więc twoje światy są bezpieczne"
     ],
-    note: ""
+    "note": ""
   },
   {
-    name: "Armor HUD",
-    version: "1.0.0",
-    icon: "armorhud",
-    fabricApi: true,
-    files: [
-      { mc: "1.21.11", file: "krycho48armorhud-1.0.0-mc1.21.11.jar", size: "27 KB" },
-      { mc: "1.21.10", file: "krycho48armorhud-1.0.0-mc1.21.10.jar", size: "27 KB" },
-      { mc: "1.21.9", file: "krycho48armorhud-1.0.0-mc1.21.9.jar", size: "27 KB" },
-      { mc: "1.21.8", file: "krycho48armorhud-1.0.0-mc1.21.8.jar", size: "27 KB" }
+    "name": "Nagrywanie",
+    "version": "1.0.0",
+    "icon": "nagrywanie",
+    "fabricApi": true,
+    "files": [
+      {
+        "mc": "1.21.11",
+        "file": "krycho48nagrywaniemod-1.0.0-mc1.21.11.jar",
+        "size": "130 KB"
+      },
+      {
+        "mc": "1.21.10",
+        "file": "krycho48nagrywaniemod-1.0.0-mc1.21.10.jar",
+        "size": "130 KB"
+      },
+      {
+        "mc": "1.21.9",
+        "file": "krycho48nagrywaniemod-1.0.0-mc1.21.9.jar",
+        "size": "130 KB"
+      },
+      {
+        "mc": "1.21.8",
+        "file": "krycho48nagrywaniemod-1.0.0-mc1.21.8.jar",
+        "size": "130 KB"
+      },
+      {
+        "mc": "1.21.7",
+        "file": "krycho48nagrywaniemod-1.0.0-mc1.21.7.jar",
+        "size": "130 KB"
+      },
+      {
+        "mc": "1.21.6",
+        "file": "krycho48nagrywaniemod-1.0.0-mc1.21.6.jar",
+        "size": "130 KB"
+      },
+      {
+        "mc": "1.21.5",
+        "file": "krycho48nagrywaniemod-1.0.0-mc1.21.5.jar",
+        "size": "123 KB"
+      },
+      {
+        "mc": "1.21.4",
+        "file": "krycho48nagrywaniemod-1.0.0-mc1.21.4.jar",
+        "size": "124 KB"
+      },
+      {
+        "mc": "1.21.3",
+        "file": "krycho48nagrywaniemod-1.0.0-mc1.21.3.jar",
+        "size": "124 KB"
+      },
+      {
+        "mc": "1.21.2",
+        "file": "krycho48nagrywaniemod-1.0.0-mc1.21.2.jar",
+        "size": "124 KB"
+      },
+      {
+        "mc": "1.21.1",
+        "file": "krycho48nagrywaniemod-1.0.0-mc1.21.1.jar",
+        "size": "124 KB"
+      },
+      {
+        "mc": "1.21",
+        "file": "krycho48nagrywaniemod-1.0.0-mc1.21.jar",
+        "size": "124 KB"
+      }
     ],
-    summary: "Zbroja obok paska ekwipunku z procentem wytrzymałości i ostrzeżeniem dźwiękowym.",
-    features: [
-      "Procent wytrzymałości każdej części zbroi",
-      "Głośny sygnał, gdy zbroja spadnie do 10%",
-      "Regulowana głośność, test dźwięku i szybkie wyciszanie klawiszem",
-      "Liczniki PvP: złote jabłka, zaklęte jabłka i butelki z expem",
-      "Menu, w którym wybierasz, co ma być widać"
-    ],
-    note: ""
-  },
-  {
-    name: "Nagrywanie",
-    version: "1.0.0",
-    icon: "nagrywanie",
-    fabricApi: true,
-    files: [
-      { mc: "1.21.11", file: "krycho48nagrywaniemod-1.21.11.jar", size: "128 KB" },
-      { mc: "1.21.10", file: "krycho48nagrywaniemod-1.21.10.jar", size: "128 KB" },
-      { mc: "1.21.9", file: "krycho48nagrywaniemod-1.21.9.jar", size: "128 KB" },
-      { mc: "1.21.8", file: "krycho48nagrywaniemod-1.21.8.jar", size: "128 KB" }
-    ],
-    summary: "Nagrywa rozgrywkę i pozwala ją potem obejrzeć z każdej strony.",
-    features: [
+    "summary": "Nagrywa rozgrywkę i pozwala ją potem obejrzeć z każdej strony.",
+    "features": [
       "R włącza i wyłącza nagrywanie, K otwiera menu nagrań",
       "Latająca kamera albo widok z oczu dowolnego nagranego gracza",
       "Chodzenie po nagraniu jako nowa postać",
       "Podgląd ekwipunku oraz skrzyń i pieców z nagrania",
       "Pauza, przewijanie i prędkość od 0.1x do 8x"
     ],
-    note: "Na niektórych serwerach mody do nagrywania są zabronione, więc przed nagrywaniem sprawdź regulamin."
+    "note": "Na niektórych serwerach mody do nagrywania są zabronione, więc przed nagrywaniem sprawdź regulamin."
   }
 ];
