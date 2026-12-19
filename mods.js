@@ -97,62 +97,62 @@ window.MODS = [
       {
         "mc": "1.21.11",
         "file": "krycho48armorhud-1.1.0-mc1.21.11.jar",
-        "size": "28 KB"
+        "size": "32 KB"
       },
       {
         "mc": "1.21.10",
         "file": "krycho48armorhud-1.1.0-mc1.21.10.jar",
-        "size": "28 KB"
+        "size": "32 KB"
       },
       {
         "mc": "1.21.9",
         "file": "krycho48armorhud-1.1.0-mc1.21.9.jar",
-        "size": "28 KB"
+        "size": "32 KB"
       },
       {
         "mc": "1.21.8",
         "file": "krycho48armorhud-1.1.0-mc1.21.8.jar",
-        "size": "28 KB"
+        "size": "32 KB"
       },
       {
         "mc": "1.21.7",
         "file": "krycho48armorhud-1.1.0-mc1.21.7.jar",
-        "size": "28 KB"
+        "size": "32 KB"
       },
       {
         "mc": "1.21.6",
         "file": "krycho48armorhud-1.1.0-mc1.21.6.jar",
-        "size": "28 KB"
+        "size": "32 KB"
       },
       {
         "mc": "1.21.5",
         "file": "krycho48armorhud-1.1.0-mc1.21.5.jar",
-        "size": "23 KB"
+        "size": "27 KB"
       },
       {
         "mc": "1.21.4",
         "file": "krycho48armorhud-1.1.0-mc1.21.4.jar",
-        "size": "23 KB"
+        "size": "27 KB"
       },
       {
         "mc": "1.21.3",
         "file": "krycho48armorhud-1.1.0-mc1.21.3.jar",
-        "size": "23 KB"
+        "size": "27 KB"
       },
       {
         "mc": "1.21.2",
         "file": "krycho48armorhud-1.1.0-mc1.21.2.jar",
-        "size": "23 KB"
+        "size": "27 KB"
       },
       {
         "mc": "1.21.1",
         "file": "krycho48armorhud-1.1.0-mc1.21.1.jar",
-        "size": "23 KB"
+        "size": "27 KB"
       },
       {
         "mc": "1.21",
         "file": "krycho48armorhud-1.1.0-mc1.21.jar",
-        "size": "23 KB"
+        "size": "27 KB"
       }
     ],
     "summary": "Zbroja obok paska ekwipunku z procentem wytrzymałości i ostrzeżeniem dźwiękowym.",
@@ -174,62 +174,62 @@ window.MODS = [
       {
         "mc": "1.21.11",
         "file": "krycho48trening-1.0.0-mc1.21.11.jar",
-        "size": "122 KB"
+        "size": "128 KB"
       },
       {
         "mc": "1.21.10",
         "file": "krycho48trening-1.0.0-mc1.21.10.jar",
-        "size": "122 KB"
+        "size": "128 KB"
       },
       {
         "mc": "1.21.9",
         "file": "krycho48trening-1.0.0-mc1.21.9.jar",
-        "size": "122 KB"
+        "size": "128 KB"
       },
       {
         "mc": "1.21.8",
         "file": "krycho48trening-1.0.0-mc1.21.8.jar",
-        "size": "121 KB"
+        "size": "128 KB"
       },
       {
         "mc": "1.21.7",
         "file": "krycho48trening-1.0.0-mc1.21.7.jar",
-        "size": "121 KB"
+        "size": "128 KB"
       },
       {
         "mc": "1.21.6",
         "file": "krycho48trening-1.0.0-mc1.21.6.jar",
-        "size": "121 KB"
+        "size": "128 KB"
       },
       {
         "mc": "1.21.5",
         "file": "krycho48trening-1.0.0-mc1.21.5.jar",
-        "size": "105 KB"
+        "size": "112 KB"
       },
       {
         "mc": "1.21.4",
         "file": "krycho48trening-1.0.0-mc1.21.4.jar",
-        "size": "105 KB"
+        "size": "112 KB"
       },
       {
         "mc": "1.21.3",
         "file": "krycho48trening-1.0.0-mc1.21.3.jar",
-        "size": "107 KB"
+        "size": "114 KB"
       },
       {
         "mc": "1.21.2",
         "file": "krycho48trening-1.0.0-mc1.21.2.jar",
-        "size": "107 KB"
+        "size": "114 KB"
       },
       {
         "mc": "1.21.1",
         "file": "krycho48trening-1.0.0-mc1.21.1.jar",
-        "size": "105 KB"
+        "size": "112 KB"
       },
       {
         "mc": "1.21",
         "file": "krycho48trening-1.0.0-mc1.21.jar",
-        "size": "105 KB"
+        "size": "112 KB"
       }
     ],
     "summary": "Trening PvP w singlu: walki z botami, 6 trybów i lekcje ze zwolnionym czasem.",
@@ -251,62 +251,62 @@ window.MODS = [
       {
         "mc": "1.21.11",
         "file": "krycho48nagrywaniemod-1.0.0-mc1.21.11.jar",
-        "size": "130 KB"
+        "size": "136 KB"
       },
       {
         "mc": "1.21.10",
         "file": "krycho48nagrywaniemod-1.0.0-mc1.21.10.jar",
-        "size": "130 KB"
+        "size": "136 KB"
       },
       {
         "mc": "1.21.9",
         "file": "krycho48nagrywaniemod-1.0.0-mc1.21.9.jar",
-        "size": "130 KB"
+        "size": "136 KB"
       },
       {
         "mc": "1.21.8",
         "file": "krycho48nagrywaniemod-1.0.0-mc1.21.8.jar",
-        "size": "130 KB"
+        "size": "135 KB"
       },
       {
         "mc": "1.21.7",
         "file": "krycho48nagrywaniemod-1.0.0-mc1.21.7.jar",
-        "size": "130 KB"
+        "size": "135 KB"
       },
       {
         "mc": "1.21.6",
         "file": "krycho48nagrywaniemod-1.0.0-mc1.21.6.jar",
-        "size": "130 KB"
+        "size": "135 KB"
       },
       {
         "mc": "1.21.5",
         "file": "krycho48nagrywaniemod-1.0.0-mc1.21.5.jar",
-        "size": "123 KB"
+        "size": "129 KB"
       },
       {
         "mc": "1.21.4",
         "file": "krycho48nagrywaniemod-1.0.0-mc1.21.4.jar",
-        "size": "124 KB"
+        "size": "129 KB"
       },
       {
         "mc": "1.21.3",
         "file": "krycho48nagrywaniemod-1.0.0-mc1.21.3.jar",
-        "size": "124 KB"
+        "size": "129 KB"
       },
       {
         "mc": "1.21.2",
         "file": "krycho48nagrywaniemod-1.0.0-mc1.21.2.jar",
-        "size": "124 KB"
+        "size": "129 KB"
       },
       {
         "mc": "1.21.1",
         "file": "krycho48nagrywaniemod-1.0.0-mc1.21.1.jar",
-        "size": "124 KB"
+        "size": "129 KB"
       },
       {
         "mc": "1.21",
         "file": "krycho48nagrywaniemod-1.0.0-mc1.21.jar",
-        "size": "124 KB"
+        "size": "129 KB"
       }
     ],
     "summary": "Nagrywa rozgrywkę i pozwala ją potem obejrzeć z każdej strony.",
