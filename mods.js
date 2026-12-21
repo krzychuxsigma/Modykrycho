@@ -12,6 +12,84 @@
 
 window.MODS = [
   {
+    "name": "Zbyszek mod",
+    "version": "1.0.0",
+    "icon": "ikona-zbyszek.png",
+    "fabricApi": true,
+    "files": [
+      {
+        "mc": "1.21.11",
+        "file": "krycho48zbyszek-1.0.0-mc1.21.11.jar",
+        "size": "97 KB"
+      },
+      {
+        "mc": "1.21.10",
+        "file": "krycho48zbyszek-1.0.0-mc1.21.10.jar",
+        "size": "97 KB"
+      },
+      {
+        "mc": "1.21.9",
+        "file": "krycho48zbyszek-1.0.0-mc1.21.9.jar",
+        "size": "97 KB"
+      },
+      {
+        "mc": "1.21.8",
+        "file": "krycho48zbyszek-1.0.0-mc1.21.8.jar",
+        "size": "97 KB"
+      },
+      {
+        "mc": "1.21.7",
+        "file": "krycho48zbyszek-1.0.0-mc1.21.7.jar",
+        "size": "97 KB"
+      },
+      {
+        "mc": "1.21.6",
+        "file": "krycho48zbyszek-1.0.0-mc1.21.6.jar",
+        "size": "97 KB"
+      },
+      {
+        "mc": "1.21.5",
+        "file": "krycho48zbyszek-1.0.0-mc1.21.5.jar",
+        "size": "97 KB"
+      },
+      {
+        "mc": "1.21.4",
+        "file": "krycho48zbyszek-1.0.0-mc1.21.4.jar",
+        "size": "97 KB"
+      },
+      {
+        "mc": "1.21.3",
+        "file": "krycho48zbyszek-1.0.0-mc1.21.3.jar",
+        "size": "97 KB"
+      },
+      {
+        "mc": "1.21.2",
+        "file": "krycho48zbyszek-1.0.0-mc1.21.2.jar",
+        "size": "97 KB"
+      },
+      {
+        "mc": "1.21.1",
+        "file": "krycho48zbyszek-1.0.0-mc1.21.1.jar",
+        "size": "96 KB"
+      },
+      {
+        "mc": "1.21",
+        "file": "krycho48zbyszek-1.0.0-mc1.21.jar",
+        "size": "96 KB"
+      }
+    ],
+    "summary": "Zbyszek z wioski: daj mu piwo z beczki, a pomoże ci we wszystkim.",
+    "features": [
+      "Beczka na piwo: woda, 3 kwiaty i 20 sekund czekania",
+      "Zbyszek siedzi pod domem w każdej wiosce, dopóki z którymś nie pogadasz",
+      "Za piwo wstaje i pomaga: chodzi za tobą, pilnuje, bije moby i robi farmę",
+      "Wyprawy po rudy i przedmioty, nawet po elytrę (najpierw zdobywa wszystko po kolei)",
+      "Kolejne piwo daje mu siłę, szybkość i szybsze kopanie, a w zbroi, którą mu dasz, chodzi",
+      "Rozmowa w okienku i na czacie (napisz np. Zbyszek, chodź za mną)"
+    ],
+    "note": "Działa tylko w trybie jednoosobowym. Deski robisz z bloku desek w kamieniarce."
+  },
+  {
     "name": "No Fog",
     "version": "1.2.1",
     "icon": "nofog",
