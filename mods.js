@@ -13,81 +13,83 @@
 window.MODS = [
   {
     "name": "Zbyszek mod",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "icon": "ikona-zbyszek.png",
     "fabricApi": true,
     "files": [
       {
         "mc": "1.21.11",
-        "file": "krycho48zbyszek-1.0.0-mc1.21.11.jar",
-        "size": "97 KB"
+        "file": "krycho48zbyszek-1.1.0-mc1.21.11.jar",
+        "size": "139 KB"
       },
       {
         "mc": "1.21.10",
-        "file": "krycho48zbyszek-1.0.0-mc1.21.10.jar",
-        "size": "97 KB"
+        "file": "krycho48zbyszek-1.1.0-mc1.21.10.jar",
+        "size": "139 KB"
       },
       {
         "mc": "1.21.9",
-        "file": "krycho48zbyszek-1.0.0-mc1.21.9.jar",
-        "size": "97 KB"
+        "file": "krycho48zbyszek-1.1.0-mc1.21.9.jar",
+        "size": "139 KB"
       },
       {
         "mc": "1.21.8",
-        "file": "krycho48zbyszek-1.0.0-mc1.21.8.jar",
-        "size": "97 KB"
+        "file": "krycho48zbyszek-1.1.0-mc1.21.8.jar",
+        "size": "139 KB"
       },
       {
         "mc": "1.21.7",
-        "file": "krycho48zbyszek-1.0.0-mc1.21.7.jar",
-        "size": "97 KB"
+        "file": "krycho48zbyszek-1.1.0-mc1.21.7.jar",
+        "size": "139 KB"
       },
       {
         "mc": "1.21.6",
-        "file": "krycho48zbyszek-1.0.0-mc1.21.6.jar",
-        "size": "97 KB"
+        "file": "krycho48zbyszek-1.1.0-mc1.21.6.jar",
+        "size": "139 KB"
       },
       {
         "mc": "1.21.5",
-        "file": "krycho48zbyszek-1.0.0-mc1.21.5.jar",
-        "size": "97 KB"
+        "file": "krycho48zbyszek-1.1.0-mc1.21.5.jar",
+        "size": "139 KB"
       },
       {
         "mc": "1.21.4",
-        "file": "krycho48zbyszek-1.0.0-mc1.21.4.jar",
-        "size": "97 KB"
+        "file": "krycho48zbyszek-1.1.0-mc1.21.4.jar",
+        "size": "139 KB"
       },
       {
         "mc": "1.21.3",
-        "file": "krycho48zbyszek-1.0.0-mc1.21.3.jar",
-        "size": "97 KB"
+        "file": "krycho48zbyszek-1.1.0-mc1.21.3.jar",
+        "size": "139 KB"
       },
       {
         "mc": "1.21.2",
-        "file": "krycho48zbyszek-1.0.0-mc1.21.2.jar",
-        "size": "97 KB"
+        "file": "krycho48zbyszek-1.1.0-mc1.21.2.jar",
+        "size": "139 KB"
       },
       {
         "mc": "1.21.1",
-        "file": "krycho48zbyszek-1.0.0-mc1.21.1.jar",
-        "size": "96 KB"
+        "file": "krycho48zbyszek-1.1.0-mc1.21.1.jar",
+        "size": "138 KB"
       },
       {
         "mc": "1.21",
-        "file": "krycho48zbyszek-1.0.0-mc1.21.jar",
-        "size": "96 KB"
+        "file": "krycho48zbyszek-1.1.0-mc1.21.jar",
+        "size": "138 KB"
       }
     ],
-    "summary": "Zbyszek z wioski: daj mu piwo z beczki, a pomoże ci we wszystkim.",
+    "summary": "Zbyszek z wioski z mózgiem AI: pogadasz z nim o wszystkim, a za piwo zrobi, co mu każesz.",
     "features": [
       "Beczka na piwo: woda, 3 kwiaty i 20 sekund czekania",
       "Zbyszek siedzi pod domem w każdej wiosce, dopóki z którymś nie pogadasz",
       "Za piwo wstaje i pomaga: chodzi za tobą, pilnuje, bije moby i robi farmę",
       "Wyprawy po rudy i przedmioty, nawet po elytrę (najpierw zdobywa wszystko po kolei)",
       "Kolejne piwo daje mu siłę, szybkość i szybsze kopanie, a w zbroi, którą mu dasz, chodzi",
-      "Rozmowa w okienku i na czacie (napisz np. Zbyszek, chodź za mną)"
+      "NOWE: AI jak w Verity. Piszesz na czacie cokolwiek, a Zbyszek odpowiada i sam robi, o co prosisz",
+      "NOWE: przynosi każdy przedmiot z survivala, np. przynieś mi 5 diamentów",
+      "AI za darmo na twoim kompie (Ollama) albo z internetu (Groq, Gemini). Jest też tryb, w którym sam piszesz za Zbyszka"
     ],
-    "note": "Działa tylko w trybie jednoosobowym. Deski robisz z bloku desek w kamieniarce."
+    "note": "Działa tylko w trybie jednoosobowym. Deski robisz z bloku desek w kamieniarce. Ustawienia AI: komenda /zbyszek ai."
   },
   {
     "name": "No Fog",
